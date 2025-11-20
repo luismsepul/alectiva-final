@@ -1,0 +1,19 @@
+# Node/Vite project
+node_modules/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log
+
+# Environment files
+.env
+server/.env
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Misc
+Thumbs.db
